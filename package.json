@@ -1,0 +1,1 @@
+{ "name": "sycord-orbchanger", "private": true, "license": "GPL-3.0-or-later", "scripts": { "build": "node build.mjs" }, "devDependencies": { "@swc/core": "1.13.5", "esbuild": "0.25.10" } }

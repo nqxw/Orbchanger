@@ -1,0 +1,11 @@
+{
+    "name": "Orb Changer",
+    "description": "Shows any orb amount you pick in your Orbs balance. Only you see it: it is client sided.",
+    "authors": [
+        {
+            "name": "sy"
+        }
+    ],
+    "main": "index.js",
+    "hash": "e4557fad5c8ced4b2fbc5e1207ad67ef11ab0b1e1ff6ee1ed6b0337b9b5fb62a"
+}
